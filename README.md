@@ -1,4 +1,4 @@
-# DataReuse
+# DataReuse 经验提取器
 随智能时代发展，AIGC在互联网产生的数据指数增长，愿望是实现某种框架可以处理海量数据，提取其中的价值，复用数据，达到数据复利或数据飞轮效果，投入原有生产优化或新邻域。
 
 可用技术分析：LangGraph，LangChain，FastAPI，Mutil-Agent，RAG，MCP，Vibe-Coding， Hbase，Spark，Python
