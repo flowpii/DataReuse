@@ -1,11 +1,11 @@
 # DataReuse
 随智能时代发展，AIGC在互联网产生的数据指数增长，愿望是实现某种框架可以处理海量数据，提取其中的价值，复用数据，达到数据复利或数据飞轮效果，投入原有生产优化或新邻域。
 
-技术分析：Mutil-Agent，RAG，MCP，Vibe-Coding， Hbase，Spark，Python
+可用技术分析：LangGraph，LangChain，FastAPI，Mutil-Agent，RAG，MCP，Vibe-Coding， Hbase，Spark，Python
 
 需求分析-功能：
 1-整理通用大模型导出的对话，作为新知识库md/pdf/txt等。
-2-利用agent框架实现数据分类。
+2-智能体，人工方式实现对数据分类，场景1-经验1，经验2。
 
 以整理我个人的AI对话数据为引，构建框架，在提出问题-设计方案-解决问题过程中调整需求-功能-效果。
 问题1：由llm读取资料时生成资料中的方法论系统实现方案后，分阶段M0-M3构建系统。Qoder根据M0阶段方案生成多智能体系统时，用的全是从头构建的代码，即python库中的包，没有掌握资料中同类型的多智能体项目实现的精髓，没有用的langgraph，langchain等技术，核心重点没有体现。我想利用llm、Qoder的导入对话，   1-用于重新理解，构建系统M0阶段。
